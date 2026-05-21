@@ -1,0 +1,12 @@
+!DOCTYPE html
+html
+head
+    meta charset=UTF-8
+    meta http-equiv=refresh content=0; url=httpst.meradovbuff108
+    scriptwindow.location.href = httpst.meradovbuff108;script
+    titleПереход...title
+head
+body
+    pЕсли переход не произошел автоматически, a href=httpst.meradovbuff108нажмите сюдаa.p
+body
+html
